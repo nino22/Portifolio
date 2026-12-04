@@ -15,9 +15,12 @@ escrevendoLetra(titulo);
 
 const ativaMenu = document.querySelector('.fa-bars');
 const navegacao = document.querySelector('.navegacao-primaria');
+const navMenu = document.querySelector('header .navegacao-primaria')
+
 
 ativaMenu.addEventListener('click', () => {
     ativaMenu.classList.toggle('fa-bars');
     ativaMenu.classList.toggle('fa-xmark');
     navegacao.classList.toggle('ativo');
+    navMenu.classList.toggle('ativado')
 });
