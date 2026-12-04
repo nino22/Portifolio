@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap');
+
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    background-color: #000;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+header {
+    background-color: #000;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+header h1 {
+    color: #dc3545;
+    font-size: 2.5rem;
+}
+
+header span {
+    color: #fff;
+}
+
+
+header .navegacao-primaria {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+header .navegacao-primaria li a {
+    padding: 10px;
+    color: #fff;
+}
+
+.section-div {
+    animation: inicializar 2s forwards;
+    background-color: #000;
+    display: grid;
+    gap: 10px;
+    align-items: center;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.section-div div {
+    margin: 120px;
+    align-self: start;
+    display: grid;
+    gap: 30px;
+
+}
+
+.section-div div h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 35px;
+    font-weight: 600;
+    color: white;
+
+}
+
+.section-div div p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 200;
+    color: rgb(210, 207, 207);
+
+}
+
+.section-div  img{
+    max-width: 400px;
+    border-radius: 30%;
+}
+
+
+
+header h1 {
+    color: #dc3545;
+    font-size: 2.5rem;
+
+}
+
+header span {
+    color: #fff;
+}
+
+header .navegacao-primaria {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+header .navegacao-primaria li a {
+    padding: 22px;
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.digitando::after {
+    content: '|';
+    margin-left: 5px;
+    opacity: 1;
+    animation: pisca 0.7s infinite;
+}
+
+
+@keyframes pisca {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+
+@keyframes inicializar {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -60px, 0);
+    }
+
+    to´ {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+/* SEÇÃO PRINCIPAL SOBRE MIM */
+
+main {
+    background-color: #111;
+    color: #fff;
+}
+main .sobre {
+    margin-top: 60px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    padding: 40px;
+
+}
+
+.sobre_titulo {
+    margin: 30px 0;
+    grid-column: 1/-1;
+    text-align: center;
+    color: #fff;
+}
+
+.sobre_titulo h1 {
+    font-size: 2.5rem;
+    color: #ff5d56;
+    margin-bottom: 15px;
+    font-family: 'Berkshire Swash', cursive;
+}
+.sobre_titulo p {
+    color: #707070;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.sobre_titulo div {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.sobre_titulo span {
+    display: block;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: #dc3545;
+}
+
+.sobre img {
+    animation: ladoSecao 2s ease-in-out forwards;
+    cursor: pointer;
+    grid-row: 2;
+    max-width: 100%;
+    border-radius: 4px;
+    filter: blur(0);
+}
+
+.sobre img:hover {
+    filter: .5s ease-in;
+    filter: blur(1px);
+}
+
+.sobre_conteudo {
+    animation: sobeSecao 2s ease-in-out forwards;
+    grid-column: 2/-1;
+    display: grid;
+    color: #707070;
+    grid-template-columns: 1fr 1fr;
+}
+
+.sobre_texto {
+    display: grid;
+    grid-column: 1/-1;
+    grid-template-columns: 1fr 1fr;
+}
+
+.sobre_texto h1 {
+    font-size: 2.3rem;
+    color: #fff;
+    grid-column: 1/-1;
+}
+
+.sobre_texto h1::after {
+    background-color: #ff5d56;
+    height: 6px;
+    width: 60px;
+    margin: 20px 0;
+    content: '';
+    border-radius: 5px;
+}
+
+.sobre_texto p {
+    color: #707070;
+    font-size: 1.3rem;
+    grid-row: 2;
+    grid-column: 1/-1;
+}
+
+.sobre_info {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: 1/-1;
+    gap: 15px;
+    align-items: center;
+}
+
+.sobre_info i {
+    color: #dc3545;
+    display: inline-block;
+    padding-right: 15px;
+    font-size: 1.5rem;
+}
+
+.sobre_info p {
+    font-size: .9rem;
+}
+
+@keyframes sobeSecao {
+    from {
+        transition: .2s;
+        transform: translate3d(20px, 0, 0);
+    }
+    to {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+
+@keyframes ladoSecao {
+    from {
+        transition: .2s;
+        transform: translate3d(-20px, 0, 0);
+    }
+    to {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1192px) {
+    .section-div {
+        all: revert;
+    }
+    .section-div img {
+        display: none;
+    }
+    header .navegacao-primaria {
+        display: none;
+    }
+    header i {
+        color: #f7f7f7;
+        font-size: 3rem;
+    }
+    .navegacao-primaria {
+        margin: 0;
+    }
+}
+
+@media (max-width: 1192px) {
+    .sobre img {
+        grid-column: 1/-1;
+        justify-self: center;
+    }
+    .sobre_conteudo {
+        grid-column: 1/-1;
+    }
+}
+
+/* Seção Serviços */
+
+.meu_servicos {
+    color: white;
+}
