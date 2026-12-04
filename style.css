@@ -440,3 +440,7 @@ main .sobre {
     border-bottom: 2px solid red;
     border-left: 2px solid red;
 }
+
+.curriculo_generico {
+    color: white;
+}
