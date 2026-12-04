@@ -441,6 +441,127 @@ main .sobre {
     border-left: 2px solid red;
 }
 
-.curriculo_generico {
+.curriculo {
     color: white;
+}
+
+.curriculo_generico {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 10px;
+    align-items: start;
+}
+
+.curriculo_generico h2 {
+    font-family: 'poppins';
+    font-size: 1.5rem;
+    background-color: #ff5d56;
+    justify-self: start;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.curriculo_generico h2 i {
+    margin-right: 6px;
+
+}
+
+.experiencia {
+    margin-bottom: 30px;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.educacao {
+    margin-bottom: 30px;
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.experiencia_conteudo ul {
+    color: #ff5d56;
+    gap: 10px;
+    display: flex;
+    cursor: pointer;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.curriculo_generico .experiencia_conteudo div {
+    background-color: #222;
+    padding: 40px;
+    position: relative;
+}
+
+.curriculo_generico .experiencia_conteudo div::before {
+    content: '';
+    border-right: 30px solid transparent;
+    border-bottom: 30px solid #222;
+    position: absolute;
+    top: -20px;
+    left: 0px;
+    display: inline-block;
+}
+
+.curriculo_generico .experiencia_conteudo div span {
+    color: #dc3545;
+    font-family: 'poppins';
+    font-weight: bold;
+}
+
+.curriculo_generico .experiencia_conteudo div h3 {
+    font-family: 'poppins';
+    margin: 10px 0;
+}
+
+.curriculo_generico .experiencia_conteudo div p {
+    color: #707070;
+    font-size: 1.1rem;
+    border-radius: 3px;
+}
+
+/* Meus diplomas e cursos */
+
+.educacao_conteudo ul {
+    color: #ff5d56;
+    gap: 10px;
+    display: flex;
+    cursor: pointer;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.curriculo_generico .educacao_conteudo div {
+    background-color: #222;
+    padding: 40px;
+    position: relative;
+}
+
+.curriculo_generico .educacao_conteudo div::before {
+    content: '';
+    border-right: 30px solid transparent;
+    border-bottom: 30px solid #222;
+    position: absolute;
+    top: -20px;
+    left: 0px;
+    display: inline-block;
+}
+
+.curriculo_generico .educacao_conteudo div span {
+    color: #dc3545;
+    font-family: 'poppins';
+    font-weight: bold;
+}
+
+.curriculo_generico .educacao_conteudo div h3 {
+    font-family: 'poppins';
+    margin: 10px 0;
+}
+
+.curriculo_generico .educacao_conteudo div p {
+    color: #707070;
+    font-size: 1.1rem;
+    border-radius: 3px;
 }
