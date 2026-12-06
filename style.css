@@ -491,10 +491,14 @@ main .sobre {
 
 .curriculo_generico .experiencia_conteudo div {
     background-color: #222;
+    animation: ladoSecao .5s ease-in-out forwards;
     padding: 40px;
     position: relative;
 }
 
+.curriculo_generico .experiencia_conteudo div.ativo {
+    display: block;
+} 
 .curriculo_generico .experiencia_conteudo div::before {
     content: '';
     border-right: 30px solid transparent;
@@ -521,6 +525,9 @@ main .sobre {
     font-size: 1.1rem;
     border-radius: 3px;
 }
+.experiencia_conteudo ul li.ativo  {
+    color: #3e3d3d;
+}
 
 /* Meus diplomas e cursos */
 
@@ -536,6 +543,8 @@ main .sobre {
 .curriculo_generico .educacao_conteudo div {
     background-color: #222;
     padding: 40px;
+    display: none;
+    animation: ladoSecao .5s ease-in-out forwards;
     position: relative;
 }
 
@@ -565,3 +574,10 @@ main .sobre {
     font-size: 1.1rem;
     border-radius: 3px;
 }
+
+.educacao_conteudo ul li.ativo  {
+    color: #3e3d3d;
+}
+.curriculo_generico .educacao_conteudo div.ativo {
+    display: block;
+} 
